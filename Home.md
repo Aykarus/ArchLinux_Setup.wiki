@@ -12,14 +12,15 @@ You can do this through a wired or wireless connection.
 #### Wired.
 1. Connect through Ethernet
 2. Try to ping any site
-3. Use '$dhcpcd' command if issues occur
+3. Use `$dhcpcd` command if issues occur
 4. Over all this should be a simple process
 
 #### WIFI.
 *note: for this i will be using wifi-menu
 1. Install the dialog dependency using
 `$sudo pacman -S dialog`
-2. Run '$wifi-menu'
+2. Run 
+`$wifi-menu`
 
 
 ### Partitions
