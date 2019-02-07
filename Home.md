@@ -22,5 +22,9 @@ You can do this through a wired or wireless connection.
 2. Run 
 `$wifi-menu`
 
+### Set Time
+use `timedatectl set-ntp true`
+
 
 ### Partitions
+For this you can use `fdisk` but I prefer to use `cfdisk` as it is a graphical way of partitioning your drives. partition your drives however you like but i will make one swap and one large drive for everything. 
