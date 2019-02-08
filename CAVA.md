@@ -13,6 +13,7 @@ If you are going to use pulseaudio you might want to install these as well
 
 `pacman -S pulseaudio-alsa pavucontrol paprefs`
 
+These will help with controlling pulseaudios input/output
 
 ## Configure the Config
-These will help with controlling pulseaudios input/output when all is installed you must go open the config file for me that was located in the `~/.config/cava/config` look through the inputs and choose accordingly, the easiest way is to go through pulse. so uncomment `method = pulse` & 'source = auto`.
+When all is installed you must go open the config file for me that was located in the `~/.config/cava/config` look through the inputs and choose accordingly, the easiest way is to go through pulse. so uncomment `method = pulse` & 'source = auto`.
