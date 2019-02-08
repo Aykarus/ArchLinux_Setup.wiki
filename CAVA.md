@@ -7,11 +7,11 @@ following the instructions on the official site should be fairly straight forwar
 
 ## Install Dependencies
 
-`pacman -S base-devel fftw ncurses alsa-lib iniparser pulseaudio cava`
+>`pacman -S base-devel fftw ncurses alsa-lib iniparser pulseaudio cava`
 
 If you are going to use pulseaudio you might want to install these as well
 
-`pacman -S pulseaudio-alsa pavucontrol paprefs`
+>`pacman -S pulseaudio-alsa pavucontrol paprefs`
 
 These will help with controlling pulseaudios input/output
 
