@@ -1,5 +1,5 @@
 
-# [CAVA](https://github.com/karlstav/cava)
+## [CAVA](https://github.com/karlstav/cava)
 
 CAVA is a terminal based audio visualizer for Linux distributions
 following the instructions on the official site should be fairly straight forward. However this guide will deal with some issues I've encountered and will be a journal on how I fixed them.
