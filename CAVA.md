@@ -9,7 +9,7 @@ following the instructions on the official site should be fairly straight forwar
 
 `pacman -S base-devel fftw ncurses alsa-lib iniparser pulseaudio cava`
 
-If you are using ALSA you might want to include these packages as well
+If you are going to use pulseaudio you might want to install these as well
 
 `pacman -S pulseaudio-alsa pavucontrol paprefs`
 
